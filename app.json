@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "UFS Field Operations",
+    "slug": "ufs-development",
+    "scheme": "ufs-field-operations",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.kundu6007steam.ufsfieldoperations",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.kundu6007steam.ufsfieldoperations",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "largeIcon": "./assets/notification-large-icon.png",
+          "color": "#2E398E",
+          "sounds": ["./assets/ufs_chime.wav"],
+          "defaultChannel": "ufs_alerts"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-secure-store",
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/logo@3x.png",
+          "imageWidth": 280,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow UFS Field Operations to use the camera to capture safety audit photos.",
+          "photosPermission": "Allow UFS Field Operations to access your photos to attach safety audit documents."
+        }
+      ],
+      "expo-sharing"
+    ],
+    "owner": "harsh-kumar66s-team",
+    "extra": {
+      "eas": {
+        "projectId": "6767a3b2-6674-473b-9b87-6dd71b43f719"
+      }
+    }
+  }
+}

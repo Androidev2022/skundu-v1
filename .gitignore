@@ -1,0 +1,10 @@
+node_modules
+.expo/
+
+# Native folders - managed by Expo Prebuild (EAS Build regenerates these)
+/android
+/ios
+
+# Local environment config (see .env.example)
+.env
+.env.local

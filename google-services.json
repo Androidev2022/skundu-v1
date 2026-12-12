@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175765632595",
+    "project_id": "ufs2026",
+    "storage_bucket": "ufs2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175765632595:android:ea6ae510e35607a080b8a6",
+        "android_client_info": {
+          "package_name": "com.kundu6007steam.ufsfieldoperations"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4mBlyhE6Paj7ZhisyOFooGq_63Ves2Tw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
